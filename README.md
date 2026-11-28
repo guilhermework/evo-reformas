@@ -7,7 +7,7 @@ Site estático (HTML + CSS + JS). Basta abrir `index.html` no navegador ou publi
 - `css/style.css` — tokens de cor/tipografia, layout e responsivo
 - `js/main.js` — interações (preloader, menu, cursor, scroll, projetos, processo)
 - `assets/img/` — fotos do álbum da EVO (WebP, cores harmonizadas, sem metadados). Os arquivos com `simulacao` no nome são simulações de projeto e aparecem identificados na página
-- `assets/favicon.svg` e `assets/og-evo.jpg` — ícone e imagem de compartilhamento da marca atual. A logo do site é um SVG desenhado a partir da arte da marca (laranja `#f4560f`, fundo `#1b1c18`, fonte Montserrat)
+- `assets/favicon.svg` e `assets/previa-evo.jpg` — ícone e imagem de prévia do link (1200×630). As tags de prévia no `index.html` usam o endereço completo `https://evo-reformas.vercel.app`: troque se o domínio mudar. A logo do site é um SVG desenhado a partir da arte da marca (laranja `#f4560f`, fundo `#1b1c18`, fonte Montserrat)
 - `assets/evo-logo-original.png` — logo anterior (sem uso)
 
 Bibliotecas via CDN: GSAP 3.12.5 + ScrollTrigger (cdnjs) e Lenis 1.1.13 (jsDelivr).
