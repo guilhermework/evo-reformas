@@ -16,10 +16,11 @@ Sem essas bibliotecas, ou com "reduzir movimento" ativo no sistema, o site cai n
 ## Substituir antes de publicar
 | O quê | Onde |
 |---|---|
-| Número do WhatsApp (`5500000000000`) | `index.html` (vários links `wa.me`) e `js/main.js` (`waNumber`) |
-| Telefone exibido `+55 (00) 00000-0000` | `index.html` (contato e rodapé) |
 | E-mail `contato@evoreformas.com.br` | `index.html` |
-| Links do Instagram / LinkedIn | `index.html` (menu e rodapé) |
+| Link do LinkedIn | `index.html` (menu e rodapé) |
 | Horário de atendimento | `index.html` |
 | Fotos de “Condomínios” e “Manutenção” (ilustrativas, de outras obras) e textos dos serviços | `index.html`, seção `#servicos` — conferir e trocar |
 | Títulos e descrições dos projetos (escritos a partir das fotos) | `index.html`, seção `#projetos` — conferir e ajustar |
+
+## Contatos publicados
+WhatsApp e telefone `+55 (61) 99316-9202` (links `wa.me` no `index.html` e `waNumber` no `js/main.js`) · Instagram `@evoreformas`.

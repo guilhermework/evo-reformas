@@ -178,7 +178,7 @@
       form.phone.value.trim() && `Telefone: ${form.phone.value.trim()}.`,
       form.message.value.trim() && `Sobre o projeto: ${form.message.value.trim()}`,
     ].filter(Boolean).join('\n');
-    const waNumber = '5500000000000'; // ← substitua pelo número oficial da EVO
+    const waNumber = '5561993169202'; // WhatsApp oficial da EVO
     const url = `https://wa.me/${waNumber}?text=${encodeURIComponent(text)}`;
     const win = window.open(url, '_blank', 'noopener');
     msgEl.textContent = '';
