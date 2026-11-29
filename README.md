@@ -16,8 +16,6 @@ Sem essas bibliotecas, ou com "reduzir movimento" ativo no sistema, o site cai n
 ## Substituir antes de publicar
 | O quê | Onde |
 |---|---|
-| E-mail `contato@evoreformas.com.br` | `index.html` |
-| Link do LinkedIn | `index.html` (menu e rodapé) |
 | Horário de atendimento | `index.html` |
 | Fotos de “Condomínios” e “Manutenção” (ilustrativas, de outras obras) e textos dos serviços | `index.html`, seção `#servicos` — conferir e trocar |
 | Títulos e descrições dos projetos (escritos a partir das fotos) | `index.html`, seção `#projetos` — conferir e ajustar |
