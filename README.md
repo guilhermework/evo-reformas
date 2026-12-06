@@ -16,7 +16,7 @@ Sem essas bibliotecas, ou com "reduzir movimento" ativo no sistema, o site cai n
 ## Substituir antes de publicar
 | O quê | Onde |
 |---|---|
-| Horário de atendimento | `index.html` |
+| Horário de atendimento (Seg–Sex 9h–17h, confirmado pelo cliente) | `index.html` |
 | Fotos de “Condomínios” e “Manutenção” (ilustrativas, de outras obras) e textos dos serviços | `index.html`, seção `#servicos` — conferir e trocar |
 | Títulos e descrições dos projetos (escritos a partir das fotos) | `index.html`, seção `#projetos` — conferir e ajustar |
 
